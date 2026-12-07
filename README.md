@@ -22,7 +22,10 @@
 ɪ'ᴍ ᴀɴ ɪɴᴛʀᴏᴠᴇʀᴛ, ꜱᴏ ɪ ʀᴀʀᴇʟʏ ɪɴɪᴛɪᴀᴛᴇ ᴄᴏɴᴠᴇʀꜱᴀᴛɪᴏɴꜱ. <br>
 <br>ɪꜰ ʏᴏᴜ ᴡᴏᴜʟᴅ ʟɪᴋᴇ ᴛᴏ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴍᴇ, ᴅᴏɴ’ᴛ ʜᴇꜱɪᴛᴀᴛᴇ ᴛᴏ ʀᴇᴀᴄʜ ᴏᴜᴛ.
   </div>
+
   
+<img src="https://github.com/user-attachments/assets/0e963a79-5936-4bf2-83ec-3e2b3e48577e" alt="4bb5553076245d27c0de9d4bcd26474c" width="300" height="300" align="right" style="margin-left: 20px;">
+
 
 
 
