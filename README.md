@@ -19,6 +19,44 @@
 <br>
 ɪ'ᴍ ᴀɴ ɪɴᴛʀᴏᴠᴇʀᴛ, ꜱᴏ ɪ ʀᴀʀᴇʟʏ ɪɴɪᴛɪᴀᴛᴇ ᴄᴏɴᴠᴇʀꜱᴀᴛɪᴏɴꜱ. <br>
 <br>ɪꜰ ʏᴏᴜ ᴡᴏᴜʟᴅ ʟɪᴋᴇ ᴛᴏ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴍᴇ, ᴅᴏɴ’ᴛ ʜᴇꜱɪᴛᴀᴛᴇ ᴛᴏ ʀᴇᴀᴄʜ ᴏᴜᴛ.
+<div class="box">
+  <img src="https://github.com/user-attachments/assets/0d29755c-ed7c-4b9e-8e26-fe9cb233dbd4" alt="4bb5553076245d27c0de9d4bcd26474c" class="thumb">
+  <div class="content">
+    <h2>Tiêu đề bài viết</h2>
+    <p>Đây là phần nội dung chữ nằm ở bên phải.</p>
+  </div>
+</div>
+
+<style>
+.box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.thumb {
+  width: 250px;
+  height: 222px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .thumb {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
 
 
 
