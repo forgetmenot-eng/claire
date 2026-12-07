@@ -5,7 +5,7 @@
 
   
     
-<img src="https://github.com/user-attachments/assets/62cd61eb-5297-457b-9678-ce214542ffe3" alt="208439c97f594476cd90ad64b3a08e57 (1)" width="400" align="right" style="margin-left: 20px;">
+<img src="https://github.com/user-attachments/assets/62cd61eb-5297-457b-9678-ce214542ffe3" alt="208439c97f594476cd90ad64b3a08e57 (1)" width="350" align="right" style="margin-left: 20px;">
 
 <div class="box">
  <h2></h2>
@@ -24,11 +24,7 @@
 <br>ɪꜰ ʏᴏᴜ ᴡᴏᴜʟᴅ ʟɪᴋᴇ ᴛᴏ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴍᴇ, ᴅᴏɴ’ᴛ ʜᴇꜱɪᴛᴀᴛᴇ ᴛᴏ ʀᴇᴀᴄʜ ᴏᴜᴛ.</p>
   </div>
   
-<div class="box">
-    <h2>Tiêu đề bài viết</h2>
-    <p>Đây là phần nội dung chữ nằm ở bên phải.</p>
-  </div>
-</div>
+
 
 
 
