@@ -6,7 +6,7 @@
  <br>
     <div align="left">
     
-<img src="https://github.com/user-attachments/assets/62cd61eb-5297-457b-9678-ce214542ffe3" alt="208439c97f594476cd90ad64b3a08e57 (1)" width="230" align="right" style="margin-left: 20px;">
+<img src="https://github.com/user-attachments/assets/62cd61eb-5297-457b-9678-ce214542ffe3" alt="208439c97f594476cd90ad64b3a08e57 (1)" width="3000" align="right" style="margin-left: 20px;">
 
 
 
