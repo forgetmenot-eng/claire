@@ -5,8 +5,7 @@
 
 <div class="box">
  <h2></h2>
-  <img src="https://github.com/user-attachments/assets/f0de47f9-cf3c-4b4c-a4d9-ecab394534c3" alt="4bb5553076245d27c0de9d4bcd26474c" width="300" height="300" align="right" style="margin-left: 20px;">
- 
+<img src="https://github.com/user-attachments/assets/0d29755c-ed7c-4b9e-8e26-fe9cb233dbd4" alt="4bb5553076245d27c0de9d4bcd26474c" width="250" height="222" style="float: left; margin-right: 20px;">
  
 <p>☁️⋅ 𝗔𝗯𝗼𝘂𝘁 𝗺𝗲<br>
  <br>
