@@ -1,4 +1,5 @@
 
+
 <div align="center"> 
 <img width="2048" height="378" alt="image" src="https://github.com/user-attachments/assets/f0de47f9-cf3c-4b4c-a4d9-ecab394534c3" /><br>
 <br>ɢʀᴇᴇᴛɪɴɢꜱ . ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.<br>
@@ -7,7 +8,7 @@
  <br>
     <div align="left">
     
-<img src="https://github.com/user-attachments/assets/72275b1b-f4bc-4f1a-b2fe-625644590415" alt="tumblr_0f23c48dc8c8bf75dc6663a8ef0f849f_c1654191_250" width="229" height="349" align="right" style="margin-left: 20px;">
+<img src="https://github.com/user-attachments/assets/1e2aff40-7d85-420b-90a7-ef8c3430fd94" alt="tumblr_0f23c48dc8c8bf75dc6663a8ef0f849f_c1654191_250" width="229" height="349" align="right" style="margin-left: 20px;">
 
 ☁️⋅ 𝗔𝗯𝗼𝘂𝘁 𝗺𝗲<br>
  <br>
