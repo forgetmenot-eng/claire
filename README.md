@@ -1,9 +1,10 @@
+
 <div align="center"> 
 <img width="2048" height="378" alt="image" src="https://github.com/user-attachments/assets/f0de47f9-cf3c-4b4c-a4d9-ecab394534c3" /><br>
 <br>ɢʀᴇᴇᴛɪɴɢꜱ . ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.<br>
   <br>
-<img src="https://github.com/user-attachments/assets/79908eaf-f4f1-4d3d-baef-b7e83ae9148d" alt="4bb5553076245d27c0de9d4bcd26474c" width="250" height="222" align="right" style="margin-left: 20px;">
-  <img width="736" height="684" alt="208439c97f594476cd90ad64b3a08e57 jpg" src="https://github.com/user-attachments/assets/79908eaf-f4f1-4d3d-baef-b7e83ae9148d" />
+<img src="https://github.com/user-attachments/assets/81ab8957-24d3-46aa-ad4c-b19281058323" alt="4bb5553076245d27c0de9d4bcd26474c" width="250" height="222" align="right" style="margin-left: 20px;">
+ 
 
 <div class="box">
  <h2></h2>
