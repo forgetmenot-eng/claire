@@ -7,7 +7,7 @@
  <br>
     <div align="left">
     
-<img src="https://github.com/user-attachments/assets/325db738-4ca1-48b8-9c37-5be55610d8df" alt="tumblr_0f23c48dc8c8bf75dc6663a8ef0f849f_c1654191_250" width="229" height="349" align="right" style="margin-left: 20px;">
+<img src="https://github.com/user-attachments/assets/72275b1b-f4bc-4f1a-b2fe-625644590415" alt="tumblr_0f23c48dc8c8bf75dc6663a8ef0f849f_c1654191_250" width="229" height="349" align="right" style="margin-left: 20px;">
 
 ☁️⋅ 𝗔𝗯𝗼𝘂𝘁 𝗺𝗲<br>
  <br>
