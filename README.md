@@ -1,7 +1,6 @@
 <div align="center"> 
+<img width="1190" height="229" alt="image" src="https://github.com/user-attachments/assets/36473eb2-bffe-4ee3-8815-8e080456e167" />
 ɢʀᴇᴇᴛɪɴɢꜱ ᴛᴏ ʏᴏᴜ. ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.
-  <img width="1200" height="600" alt="6dac108f469e6c3ce1302e2dc0c9f6a4" src="https://github.com/user-attachments/assets/82ef7a32-73b2-4f5f-9ffd-2d9e611b3e6d" />
-
   ________________________________________________________________________________________________________________________________________________________
   <br><br>
   <div align="center">
