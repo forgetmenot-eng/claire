@@ -6,7 +6,8 @@
  <br>
     <div align="left">
     
-<img src="[https://github.com/user-attachments/assets/1e2aff40-7d85-420b-90a7-ef8c3430fd94](https://github.com/user-attachments/assets/de26cea7-2711-40ac-8baf-05773f9c60bc)" alt="tumblr_0f23c48dc8c8bf75dc6663a8ef0f849f_c1654191_250" width="229" height="349" align="right" style="margin-left: 20px;">
+<img src="[https://github.com/user-attachments/assets/72275b1b-f4bc-4f1a-b2fe-625644590415](https://github.com/user-attachments/assets/f69f67f4-7d54-46b5-80a3-c52ee0ae13c6)" alt="208439c97f594476cd90ad64b3a08e57 (1)" align="right" style="margin-left: 20px;">
+
 
 ☁️⋅ 𝗔𝗯𝗼𝘂𝘁 𝗺𝗲<br>
  <br>
