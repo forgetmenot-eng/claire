@@ -1,5 +1,5 @@
 <div align="center"> 
-<img width="1190" height="229" alt="image" src="https://github.com/user-attachments/assets/36473eb2-bffe-4ee3-8815-8e080456e167" />
+<img width="2048" height="378" alt="image" src="https://github.com/user-attachments/assets/f0de47f9-cf3c-4b4c-a4d9-ecab394534c3" />
 ɢʀᴇᴇᴛɪɴɢꜱ ᴛᴏ ʏᴏᴜ. ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.
   ________________________________________________________________________________________________________________________________________________________
   <br><br>
