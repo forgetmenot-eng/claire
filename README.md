@@ -23,7 +23,8 @@
 <br>ɪꜰ ʏᴏᴜ ᴡᴏᴜʟᴅ ʟɪᴋᴇ ᴛᴏ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴍᴇ, ᴅᴏɴ’ᴛ ʜᴇꜱɪᴛᴀᴛᴇ ᴛᴏ ʀᴇᴀᴄʜ ᴏᴜᴛ.
   </div>
 
-<img width="2400" height="1350" alt="HWAifK2bsAIcwax-Photoroom" src="https://github.com/user-attachments/assets/6de4e8b0-5fa0-47a8-a75d-06a4722dea93" />
+<img width="736" height="684" alt="208439c97f594476cd90ad64b3a08e57,jpg-Picsart-BackgroundRemover-Photoroom" src="https://github.com/user-attachments/assets/69f78869-5ea3-49b4-9e79-4b9833653de2" />
+
 
 
 
