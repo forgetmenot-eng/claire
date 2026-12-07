@@ -17,7 +17,8 @@
 <br>
 ɪ'ᴍ ᴀɴ ɪɴᴛʀᴏᴠᴇʀᴛ, ꜱᴏ ɪ ʀᴀʀᴇʟʏ ɪɴɪᴛɪᴀᴛᴇ ᴄᴏɴᴠᴇʀꜱᴀᴛɪᴏɴꜱ. <br>
 <br>ɪꜰ ʏᴏᴜ ᴡᴏᴜʟᴅ ʟɪᴋᴇ ᴛᴏ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴍᴇ, ᴅᴏɴ’ᴛ ʜᴇꜱɪᴛᴀᴛᴇ ᴛᴏ ʀᴇᴀᴄʜ ᴏᴜᴛ.
-</div><img width="250" height="222" alt="4bb5553076245d27c0de9d4bcd26474c" src="https://github.com/user-attachments/assets/c8136a06-a9a3-459b-bf2b-8dc869bf15ca" />
+<img src="anh.jpg" alt="Mô tả ảnh" class="thumb">
+<img width="250" height="222" alt="4bb5553076245d27c0de9d4bcd26474c" src="https://github.com/user-attachments/assets/0d29755c-ed7c-4b9e-8e26-fe9cb233dbd4" />
 
 
 
