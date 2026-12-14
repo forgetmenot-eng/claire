@@ -1,7 +1,11 @@
 
 <div align="center"> 
 <img width="2048" height="378" alt="image" src="https://github.com/user-attachments/assets/f0de47f9-cf3c-4b4c-a4d9-ecab394534c3" /><br>
-<br>ɢʀᴇᴇᴛɪɴɢꜱ . ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.<br>
+<br>
+ <img width="834" height="736" alt="c84ea2b171ddf7f7bdadb532b6363145" src="https://github.com/user-attachments/assets/09e2272d-b357-4576-bcc8-98945743cdf5" />
+" /><br>
+<br>
+  ɢʀᴇᴇᴛɪɴɢꜱ . ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴅ ᴍʏ ɪɴᴛʀᴏ ᴘᴀɢᴇ ʙᴇꜰᴏʀᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ. ᴛʜᴀɴᴋ ʏᴏᴜ.<br>
   <br>
 
 <div class="box">
